@@ -4,3 +4,5 @@ obj/
 *.suo
 *.db
 .vs/
+appsettings.json
+appsettings.Development.json
